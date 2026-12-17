@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachKhachHang>
+	<KhachHang MaKH="KH001">
+		<TenKH>Hà An Huy</TenKH>
+		<SDT>0911000001</SDT>
+		<Email>huy123@gmail.com</Email>
+		<DiaChi>Hải Châu, Đà Nẵng</DiaChi>
+	</KhachHang>
+	<KhachHang MaKH="KH002">
+		<TenKH>Hoàng Đức Duy</TenKH>
+		<SDT>0911000002</SDT>
+		<Email>duy123@gmail.com</Email>
+		<DiaChi>Thanh Khê, Đà Nẵng</DiaChi>
+	</KhachHang>
+	<KhachHang MaKH="KH003">
+		<TenKH>Phạm Văn Nam</TenKH>
+		<SDT>0911000003</SDT>
+		<Email>nam123@gmail.com</Email>
+		<DiaChi>Sơn Trà, Đà Nẵng</DiaChi>
+	</KhachHang>
+</DanhSachKhachHang>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="DanhSachChiTiet">
+    <xs:complexType><xs:sequence>
+      <xs:element name="ChiTiet" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType><xs:sequence>
+          <xs:element name="MaPhieu" type="xs:string"/>
+          <xs:element name="MaHang" type="xs:string"/>
+          <xs:element name="LoaiHang" type="xs:string"/>
+          <xs:element name="SoLuong" type="xs:positiveInteger"/>
+          <xs:element name="DonGia" type="xs:decimal"/>
+        </xs:sequence><xs:attribute name="MaChiTiet" type="xs:string" use="required"/></xs:complexType>
+      </xs:element>
+    </xs:sequence></xs:complexType>
+  </xs:element>
+</xs:schema>

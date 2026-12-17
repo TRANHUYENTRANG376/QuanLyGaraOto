@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachNhanVien>
+	<NhanVien>
+		<MaNV>NV001</MaNV>
+		<HoTen>Trần Huyền Trang</HoTen>
+		<SDT>0905123456</SDT>
+		<DiaChi>Đà Nẵng</DiaChi>
+		<ChucVu>Admin</ChucVu>
+		<TrangThai>true</TrangThai>
+		<TaiKhoan>
+			<TenDangNhap>admin</TenDangNhap>
+			<MatKhau>Admin@123</MatKhau>
+		</TaiKhoan>
+	</NhanVien>
+
+	<NhanVien>
+		<MaNV>NV002</MaNV>
+		<HoTen>Nguyễn Thị Khánh Vy</HoTen>
+		<SDT>0905234567</SDT>
+		<DiaChi>Đà Nẵng</DiaChi>
+		<ChucVu>Nhân viên</ChucVu>
+		<TrangThai>true</TrangThai>
+		<TaiKhoan>
+			<TenDangNhap>letan01</TenDangNhap>
+			<MatKhau>Nhanvien@123</MatKhau>
+		</TaiKhoan>
+	</NhanVien>
+
+	<NhanVien>
+		<MaNV>NV003</MaNV>
+		<HoTen>Lê Thị Trúc Hạ</HoTen>
+		<SDT>0905345678</SDT>
+		<DiaChi>Đà Nẵng</DiaChi>
+		<ChucVu>Thợ kỹ thuật</ChucVu>
+		<TrangThai>true</TrangThai>
+	</NhanVien>
+</DanhSachNhanVien>

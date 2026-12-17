@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="DanhSachNhanVien">
+    <xs:complexType><xs:sequence>
+      <xs:element name="NhanVien" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType><xs:sequence>
+          <xs:element name="MaNV" type="xs:string"/>
+          <xs:element name="HoTen" type="xs:string"/>
+          <xs:element name="SDT" type="xs:string"/>
+          <xs:element name="DiaChi" type="xs:string"/>
+          <xs:element name="ChucVu" type="xs:string"/>
+          <xs:element name="TrangThai" type="xs:boolean"/>
+          <xs:element name="TaiKhoan" minOccurs="0">
+            <xs:complexType><xs:sequence>
+              <xs:element name="TenDangNhap" type="xs:string"/>
+              <xs:element name="MatKhau" type="xs:string"/>
+            </xs:sequence></xs:complexType>
+          </xs:element>
+        </xs:sequence></xs:complexType>
+      </xs:element>
+    </xs:sequence></xs:complexType>
+  </xs:element>
+</xs:schema>

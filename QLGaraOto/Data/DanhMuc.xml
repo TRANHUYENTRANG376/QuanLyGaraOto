@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachDanhMuc>
+	<HangHoa MaHang="DV001">
+		<TenHang>Rửa xe cơ bản</TenHang>
+		<LoaiHang>Dịch vụ</LoaiHang>
+		<NhomDichVu>Rửa xe</NhomDichVu>
+		<DonViTinh>Lần</DonViTinh>
+		<DonGia>100000</DonGia>
+		<SoLuongTon />
+		<MoTa>Rửa xe bên ngoài và trong</MoTa>
+	</HangHoa>
+	<HangHoa MaHang="DV002">
+		<TenHang>Thay dầu động cơ</TenHang>
+		<LoaiHang>Dịch vụ</LoaiHang>
+		<NhomDichVu>Bảo dưỡng</NhomDichVu>
+		<DonViTinh>Lần</DonViTinh>
+		<DonGia>150000</DonGia>
+		<SoLuongTon />
+		<MoTa>Dịch vụ thay dầu động cơ</MoTa>
+	</HangHoa>
+	<HangHoa MaHang="DV003">
+		<TenHang>Kiểm tra hệ thống phanh</TenHang>
+		<LoaiHang>Dịch vụ</LoaiHang>
+		<NhomDichVu>Sửa chữa</NhomDichVu>
+		<DonViTinh>Lần</DonViTinh>
+		<DonGia>200000</DonGia>
+		<SoLuongTon />
+		<MoTa>Kiểm tra tình trạng hệ thống phanh</MoTa>
+	</HangHoa>
+	<HangHoa MaHang="PT002">
+		<TenHang>Lọc dầu</TenHang>
+		<LoaiHang>Phụ tùng</LoaiHang>
+		<NhomDichVu />
+		<DonViTinh>Cái</DonViTinh>
+		<DonGia>120000</DonGia>
+		<SoLuongTon>15</SoLuongTon>
+		<MoTa>Lọc dầu động cơ</MoTa>
+	</HangHoa>
+</DanhSachDanhMuc>

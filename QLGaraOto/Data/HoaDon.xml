@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachHoaDon>
+	<HoaDon MaHD="HD001">
+		<MaPhieu>MP001</MaPhieu>
+		<MaNVLap>NV002</MaNVLap>
+		<NgayLap>2026-12-05T11:00:00</NgayLap>
+		<TongTien>490000</TongTien>
+		<DaThanhToan>490000</DaThanhToan>
+		<TrangThaiThanhToan>Đã thanh toán</TrangThaiThanhToan>
+		<TrangThaiHoaDon>Hợp lệ</TrangThaiHoaDon>
+		<LyDoHuy />
+	</HoaDon>
+	<HoaDon MaHD="HD002">
+		<MaPhieu>MP002</MaPhieu>
+		<MaNVLap>NV002</MaNVLap>
+		<NgayLap>2026-12-06T12:00:00</NgayLap>
+		<TongTien>320000</TongTien>
+		<DaThanhToan>100000</DaThanhToan>
+		<TrangThaiThanhToan>Thanh toán một phần</TrangThaiThanhToan>
+		<TrangThaiHoaDon>Hợp lệ</TrangThaiHoaDon>
+		<LyDoHuy />
+	</HoaDon>
+</DanhSachHoaDon>

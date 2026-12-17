@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachPhieu>
+	<PhieuTiepNhan MaPhieu="MP001">
+		<BienSo>43A-12345</BienSo>
+		<MaNVTiepNhan>NV002</MaNVTiepNhan>
+		<MaTho>NV003</MaTho>
+		<NgayTiepNhan>2026-12-05T08:30:00</NgayTiepNhan>
+		<SoKm>35000</SoKm>
+		<TinhTrangXe>Xe hoạt động bình thường</TinhTrangXe>
+		<YeuCauKhachHang>Rửa xe và thay dầu nhớt</YeuCauKhachHang>
+		<GhiChu>Khách hàng chờ lấy xe</GhiChu>
+		<TrangThaiXuLy>Hoàn thành</TrangThaiXuLy>
+	</PhieuTiepNhan>
+	<PhieuTiepNhan MaPhieu="MP002">
+		<BienSo>43B-23456</BienSo>
+		<MaNVTiepNhan>NV002</MaNVTiepNhan>
+		<MaTho>NV003</MaTho>
+		<NgayTiepNhan>2026-12-06T09:00:00</NgayTiepNhan>
+		<SoKm>42000</SoKm>
+		<TinhTrangXe>Cần kiểm tra hệ thống phanh</TinhTrangXe>
+		<YeuCauKhachHang>Kiểm tra phanh và thay lọc dầu</YeuCauKhachHang>
+		<GhiChu>Ưu tiên kiểm tra phanh</GhiChu>
+		<TrangThaiXuLy>Đang xử lý</TrangThaiXuLy>
+	</PhieuTiepNhan>
+	<PhieuTiepNhan MaPhieu="MP003">
+		<BienSo>43A-34567</BienSo>
+		<MaNVTiepNhan>NV002</MaNVTiepNhan>
+		<MaTho />
+		<NgayTiepNhan>2026-12-07T10:00:00</NgayTiepNhan>
+		<SoKm>18000</SoKm>
+		<TinhTrangXe>Xe cần bảo dưỡng định kỳ</TinhTrangXe>
+		<YeuCauKhachHang>Bảo dưỡng tổng quát</YeuCauKhachHang>
+		<GhiChu>Chờ phân công thợ</GhiChu>
+		<TrangThaiXuLy>Chờ phân công</TrangThaiXuLy>
+	</PhieuTiepNhan>
+</DanhSachPhieu>

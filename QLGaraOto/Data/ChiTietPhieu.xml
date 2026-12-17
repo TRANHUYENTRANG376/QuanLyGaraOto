@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachChiTiet>
+	<ChiTiet MaChiTiet="CT001">
+		<MaPhieu>MP001</MaPhieu>
+		<MaHang>DV001</MaHang>
+		<LoaiHang>Dịch vụ</LoaiHang>
+		<SoLuong>1</SoLuong>
+		<DonGia>100000</DonGia>
+	</ChiTiet>
+	<ChiTiet MaChiTiet="CT002">
+		<MaPhieu>MP001</MaPhieu>
+		<MaHang>DV002</MaHang>
+		<LoaiHang>Dịch vụ</LoaiHang>
+		<SoLuong>1</SoLuong>
+		<DonGia>150000</DonGia>
+	</ChiTiet>
+	<ChiTiet MaChiTiet="CT003">
+		<MaPhieu>MP001</MaPhieu>
+		<MaHang>PT002</MaHang>
+		<LoaiHang>Phụ tùng</LoaiHang>
+		<SoLuong>2</SoLuong>
+		<DonGia>120000</DonGia>
+	</ChiTiet>
+	<ChiTiet MaChiTiet="CT004">
+		<MaPhieu>MP002</MaPhieu>
+		<MaHang>DV003</MaHang>
+		<LoaiHang>Dịch vụ</LoaiHang>
+		<SoLuong>1</SoLuong>
+		<DonGia>200000</DonGia>
+	</ChiTiet>
+	<ChiTiet MaChiTiet="CT005">
+		<MaPhieu>MP002</MaPhieu>
+		<MaHang>PT002</MaHang>
+		<LoaiHang>Phụ tùng</LoaiHang>
+		<SoLuong>1</SoLuong>
+		<DonGia>120000</DonGia>
+	</ChiTiet>
+</DanhSachChiTiet>

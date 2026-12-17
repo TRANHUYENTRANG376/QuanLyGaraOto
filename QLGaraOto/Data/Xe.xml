@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachXe>
+	<Xe BienSo="43A-12345">
+		<MaKH>KH001</MaKH>
+		<HangXe>Toyota</HangXe>
+		<DongXe>Vios</DongXe>
+		<NamSX>2022</NamSX>
+		<SoKmHienTai>35000</SoKmHienTai>
+		<NgayBaoDuongTiepTheo>2027-03-01</NgayBaoDuongTiepTheo>
+		<KmBaoDuongTiepTheo>40000</KmBaoDuongTiepTheo>
+	</Xe>
+	<Xe BienSo="43B-23456">
+		<MaKH>KH002</MaKH>
+		<HangXe>Honda</HangXe>
+		<DongXe>City</DongXe>
+		<NamSX>2021</NamSX>
+		<SoKmHienTai>42000</SoKmHienTai>
+		<NgayBaoDuongTiepTheo>2027-02-15</NgayBaoDuongTiepTheo>
+		<KmBaoDuongTiepTheo>47000</KmBaoDuongTiepTheo>
+	</Xe>
+	<Xe BienSo="43A-34567">
+		<MaKH>KH003</MaKH>
+		<HangXe>Mazda</HangXe>
+		<DongXe>Mazda 3</DongXe>
+		<NamSX>2023</NamSX>
+		<SoKmHienTai>18000</SoKmHienTai>
+		<NgayBaoDuongTiepTheo>2027-06-01</NgayBaoDuongTiepTheo>
+		<KmBaoDuongTiepTheo>23000</KmBaoDuongTiepTheo>
+	</Xe>
+</DanhSachXe>
